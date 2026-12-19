@@ -1,0 +1,17 @@
+TembrBoard 1.4.1-tb9.1 | Linux x86_64 | 2026-12-19
+Local test run. Build hashes may vary between runs.
+
+PASS: Echo labels follow language and script for 73 base language codes
+PASS: 73 base language codes, 37 ASR packs, layout variants and unsupported languages
+PASS: capture runs independently, wraparound, stop flush, cancellation, no dropped tail
+PASS: Echo PCM amplitude, silence, DC rejection, attack, decay and correction detection
+PASS: corrections, selection, cursor, suffix, changed text, refusal, duplicate, close, withdrawal
+PASS: terminal periods, early and late stops, pauses, withdrawn preview, punctuation, pre-existing text
+PASS: Morphe Manager 2.11.0 JVM host applied one public patch
+PASS: Manager Android DEX, JVM class and both runtime extensions present
+PASS: 27 assets and library entries, each SHA-256 matched
+PASS: 24836 unique classes, all microphone, lifecycle and STT settings calls verified
+PASS: TembrBoard, independent package and authorities, ARM64, 16 KiB APK alignment
+MPP SHA256 36e9397f307a35a9eed4b24abdbeacdf4c1384c1036d9e34c38536fb30d1f7f3
+
+Scope: JVM host only. Android UI, device installation and runtime behavior were not tested by this run.
