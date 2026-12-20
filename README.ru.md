@@ -8,6 +8,16 @@
   <a href="#legal-disclaimer">Legal Disclaimer</a>
 </p>
 
+https://github.com/user-attachments/assets/dde740e5-00ab-4d23-b570-41b163a556f8
+
+<p align="center"><sub>Диктовка на Pixel 10 Pro · 26 секунд · Озвучка на английском</sub></p>
+
+TembrBoard — независимый форк патчей [PixelBoard 1.4.1](https://github.com/Akshayykadam/PixelBoard/tree/1.4.1) с голосовым вводом на базе [TinyASR](https://github.com/dkaraush/tinyasr). Распознавание речи происходит на телефоне. Пока вы говорите, клавиатура уточняет уже набранные слова с учётом продолжения фразы.
+
+**Для запуска TinyASR достаточно нажать на микрофон.** В настройках можно вернуться к Rambler или стандартному голосовому вводу Google. Привычную клавиатуру можно оставить на телефоне.
+
+## Что умеет TembrBoard
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/media/dark-echo.png">
@@ -16,12 +26,6 @@
   <br>
   <sub>Пример панели «Эхо» · Android ARM64 · Morphe Manager · 1.4.1-tb9.1</sub>
 </p>
-
-TembrBoard — независимый форк патчей [PixelBoard 1.4.1](https://github.com/Akshayykadam/PixelBoard/tree/1.4.1) с голосовым вводом на базе [TinyASR](https://github.com/dkaraush/tinyasr). Распознавание речи происходит на телефоне. Пока вы говорите, клавиатура уточняет уже набранные слова с учётом продолжения фразы.
-
-**Для запуска TinyASR достаточно нажать на микрофон.** В настройках можно вернуться к Rambler или стандартному голосовому вводу Google. Привычную клавиатуру можно оставить на телефоне.
-
-## Что умеет TembrBoard
 
 | Действие | Результат |
 | --- | --- |

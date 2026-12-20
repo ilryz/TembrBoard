@@ -8,17 +8,21 @@
   <a href="#legal-disclaimer">Legal Disclaimer</a>
 </p>
 
-<p align="center">
-  <img src="docs/media/english-dictating.png" width="640" alt="Echo in a dark theme. The fold control is on the left and the stop button on the right.">
-  <br>
-  <sub>Echo toolbar preview · Android ARM64 · Morphe Manager · 1.4.1-tb9.1</sub>
-</p>
+https://github.com/user-attachments/assets/dde740e5-00ab-4d23-b570-41b163a556f8
+
+<p align="center"><sub>Live dictation on a Pixel 10 Pro · 26 seconds · English audio</sub></p>
 
 TembrBoard is an independent fork of the [PixelBoard 1.4.1](https://github.com/Akshayykadam/PixelBoard/tree/1.4.1) patches. It adds [TinyASR](https://github.com/dkaraush/tinyasr) to the keyboard’s microphone button. Speech recognition runs on the phone and updates the current phrase directly in your text field.
 
 **One tap starts TinyASR.** Switch to Rambler or standard Google voice typing in settings whenever you like. You can keep your current keyboard installed.
 
 ## What changes
+
+<p align="center">
+  <img src="docs/media/english-dictating.png" width="640" alt="Echo in a dark theme. The fold control is on the left and the stop button on the right.">
+  <br>
+  <sub>Echo toolbar preview · Android ARM64 · Morphe Manager · 1.4.1-tb9.1</sub>
+</p>
 
 | While you dictate | What happens |
 | --- | --- |
