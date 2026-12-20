@@ -31,7 +31,7 @@ TembrBoard is an independent fork of the [PixelBoard 1.4.1](https://github.com/A
 | Fold the keyboard | The keys slide away. Echo stays visible so you can keep talking or stop. |
 | Tap the square | The panel closes while the last audio is processed. Russian dictation drops the automatic closing period and suppresses pause ellipses. |
 
-**English, Russian and Ukrainian** come in the local build. The [language catalogue](tools/tinyasr/java/ModelCatalog.java) maps 73 base language codes to 37 packs. For another supported layout, accept the download prompt once, wait for the model, then tap the microphone again. On a multilingual layout, the primary language wins.
+The [language catalogue](tools/tinyasr/java/ModelCatalog.java) maps 73 base language codes to 37 packs. For another supported layout, accept the download prompt once, wait for the model, then tap the microphone again. On a multilingual layout, the primary language wins.
 
 ## Installation
 
