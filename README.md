@@ -8,9 +8,9 @@
   <a href="#legal-disclaimer">Legal Disclaimer</a>
 </p>
 
-https://github.com/user-attachments/assets/dde740e5-00ab-4d23-b570-41b163a556f8
+https://github.com/user-attachments/assets/3d599e0d-2af8-4fa8-afbf-78496e3a11ac
 
-<p align="center"><sub>Live dictation on a Pixel 10 Pro · 26 seconds · English audio</sub></p>
+<p align="center"><sub>Live dictation on a Pixel 10 Pro · 24.6 seconds · English audio</sub></p>
 
 TembrBoard is an independent fork of the [PixelBoard 1.4.1](https://github.com/Akshayykadam/PixelBoard/tree/1.4.1) patches. It adds [TinyASR](https://github.com/dkaraush/tinyasr) to the keyboard’s microphone button. Speech recognition runs on the phone and updates the current phrase directly in your text field.
 

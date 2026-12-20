@@ -8,9 +8,9 @@
   <a href="#legal-disclaimer">Legal Disclaimer</a>
 </p>
 
-https://github.com/user-attachments/assets/dde740e5-00ab-4d23-b570-41b163a556f8
+https://github.com/user-attachments/assets/3d599e0d-2af8-4fa8-afbf-78496e3a11ac
 
-<p align="center"><sub>Диктовка на Pixel 10 Pro · 26 секунд · Озвучка на английском</sub></p>
+<p align="center"><sub>Диктовка на Pixel 10 Pro · 24,6 секунды · Озвучка на английском</sub></p>
 
 TembrBoard — независимый форк патчей [PixelBoard 1.4.1](https://github.com/Akshayykadam/PixelBoard/tree/1.4.1) с голосовым вводом на базе [TinyASR](https://github.com/dkaraush/tinyasr). Распознавание речи происходит на телефоне. Пока вы говорите, клавиатура уточняет уже набранные слова с учётом продолжения фразы.
 
